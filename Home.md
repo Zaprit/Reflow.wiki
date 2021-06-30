@@ -1,3 +1,3 @@
 Welcome to the Reflow wiki!
 
-Please wait while I make some content...
+This documentation is primarily for users wanting to set up reflow whereas the documentation in the docs folder is for developers wanting to work on/expand on reflow
