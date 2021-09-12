@@ -6,27 +6,22 @@ This page should guide you through the steps required to install Reflow on your 
 
 Grab a copy of Reflow for your OS, unzip it in the directory of your choosing and proceed to the next section.
 
-# Configuration
+# Running Reflow
 
-The directory structure of Reflow should look something like this
+To run reflow just run the executable for your os/arch
+e.g.
+```shell
+./Reflow
 ```
-reflow-OS-ARCH/
-src/
-├─ reflow/
-│  ├─ public/
-│  │  ├─ resources.../
-│  ├─ app/
-│  │  ├─ html.../
-│  ├─ conf/
-│  │  ├─ app.conf
-│  │  ├─ reflow.conf.sample
-├─ github.com/
-│  ├─ .../
-Reflow
-run.sh
-run.bat
 ```
-copy the `src/reflow/conf/reflow.conf.sample` to `src/reflow/conf/reflow.conf` and edit that file. It should look like this:
+Reflow.exe
+```
+
+On first start Reflow creates it's configuration so once it displays the startup message stop it with Control-C and proceed to configuring it.
+
+# Configuring it
+
+The initial configuration for reflow is quite straightforward, it's just got some database configuration (note, reflow is designed to work with existing solder DBs), later other things like ssl will be added but for now this is all I've got.
 ```ini
 [database]
 driver = postgres
@@ -36,12 +31,7 @@ database = reflow
 username = 
 password = 
 ```
-fill in the database configuration with either mysql connection details or postgresql connection details. Now onto running reflow
-
-# Running Reflow
-
-To run reflow just `./run.sh` if on *Nix or `run.bat` on Windows.
-
+The only supported database is postgresql for now but more are coming soon(ish)
 # Starting Reflow on boot
 
 <COMING SOON>
